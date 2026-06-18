@@ -30,7 +30,7 @@ export default buildConfig({
   collections: [Users, Media, Services, Gallery, Team, Pages],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
-  serverURL: process.env.NEXT_PUBLIC_PAYLOAD_URL, //http://localhost:3000
+  serverURL: process.env.PAYLOAD_URL,
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),
   },
@@ -41,7 +41,7 @@ export default buildConfig({
     },
   }),
   sharp,
-   email: nodemailerAdapter({
+  email: nodemailerAdapter({
     defaultFromAddress: `${process.env.SMTP_USER}`,
     defaultFromName: 'Shakul Shots',
     transport: await nodemailer.createTransport({

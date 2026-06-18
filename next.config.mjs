@@ -20,7 +20,8 @@ const nextConfig = {
       'shakul-shots.vercel.app',
       'www.shakulshots.com',
       'shakulshots.com',
-
+      'shakulshots.vercel.app',
+      'www.shakulshots.vercel.app',
     ]
   }
 }
