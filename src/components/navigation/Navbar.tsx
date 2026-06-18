@@ -84,6 +84,7 @@ export default function Navbar() {
         {/* Sidebar Button */}
         <button
           onClick={toggleSidebar}
+          title="Contact Us"
           className={`hidden md:flex items-center cursor-pointer gap-2 px-6 py-2.5 rounded-full font-bold uppercase text-xs md:text-sm tracking-wide transition-all duration-300 transform hover:scale-105 hover:shadow-2xl ${
             scrolled
               ? 'bg-white text-black hover:bg-white shadow-lg'
@@ -96,6 +97,7 @@ export default function Navbar() {
         {/* Mobile Menu Button */}
         <button
           onClick={toggleMenu}
+          title="Menu"
           className="md:hidden p-2.5 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-300 transform hover:scale-110 active:scale-95"
         >
           <CgMenuLeft size={26} className="text-[#feeede]" />
@@ -239,6 +241,7 @@ export default function Navbar() {
                 <button
                   className="p-2 rounded-full bg-white/10 hover:bg-white/20 transition-all duration-300 hover:rotate-90 transform"
                   onClick={toggleMenu}
+                  title="Close menu"
                 >
                   <RiCloseLargeFill size={24} className="text-[#feeede]" />
                 </button>
