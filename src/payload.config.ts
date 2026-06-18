@@ -30,6 +30,8 @@ export default buildConfig({
   collections: [Users, Media, Services, Gallery, Team, Pages],
   editor: lexicalEditor(),
   secret: process.env.PAYLOAD_SECRET || '',
+  cors: [process.env.NEXT_PUBLIC_API_URL || '', 'http://localhost:3000'],
+
   serverURL: process.env.PAYLOAD_URL,
   typescript: {
     outputFile: path.resolve(dirname, 'payload-types.ts'),

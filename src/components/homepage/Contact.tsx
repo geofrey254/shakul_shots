@@ -116,7 +116,7 @@ export default function Contact({ block }: ContactProps) {
     setErrors({})
 
     try {
-      const res = await fetch(`${process.env.PAYLOAD_URL}/api/form-submissions`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/form-submissions`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
