@@ -5,7 +5,7 @@ import { Sora } from 'next/font/google'
 import Footer from '@/components/navigation/Footer'
 import type { Metadata } from 'next'
 
-const SITE_URL = 'https://example.com'
+const SITE_URL = 'https://www.shakulshots.com'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
