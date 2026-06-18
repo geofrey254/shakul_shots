@@ -1,7 +1,7 @@
 import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { FaInstagram } from "react-icons/fa6";
+import { FaInstagram } from 'react-icons/fa6'
 
 interface AboutProps {
   block: {
@@ -10,22 +10,21 @@ interface AboutProps {
       alt: string
     }
     title: string
-    paragraphOne : string
-    paragraphTwo : string
-    instagramLink : string
-    
+    paragraphOne: string
+    paragraphTwo: string
+    instagramLink: string
   }
 }
 
-export default function About({block}: AboutProps) {
+export default function About({ block }: AboutProps) {
   return (
-    <section id='about' className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-12 md:py-20">
+    <section id="about" className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-12 md:py-20">
       <div
         className="flex items-center gap-1 mb-6 text-sm tracking-wider text-gray-400"
         style={{ animation: 'slideIn 0.5s ease-out' }}
       >
-        <span>03</span>
-        <span className="text-zinc-600">{"//"}</span>
+        <span>01</span>
+        <span className="text-zinc-600">{'//'}</span>
         <span className="font-medium">ABOUT US</span>
       </div>
 
@@ -35,7 +34,8 @@ export default function About({block}: AboutProps) {
             className="text-4xl md:text-5xl lg:text-5xl text-white font-semibold tracking-tighter"
             style={{ animation: 'fadeInUp 0.6s ease-out 0.1s both' }}
           >
-{block.title}          </h2>
+            {block.title}{' '}
+          </h2>
         </div>
 
         <div className="col-span-12 md:col-span-6 flex md:justify-end">
@@ -67,25 +67,20 @@ export default function About({block}: AboutProps) {
                 href={block.instagramLink}
                 className="inline-flex items-center text-sm justify-center px-6 py-4 gap-2 rounded-full bg-white text-gray-900 font-medium shadow-md hover:shadow-lg hover:scale-105 transition-transform duration-300 inset-shadow-sm inset-shadow-red-500"
               >
-                <FaInstagram size={50} className='hover:scale-105'/>
+                <FaInstagram size={50} className="hover:scale-105" />
               </Link>
-
             </div>
           </div>
         </div>
-        <div className='col-span-1'></div>
+        <div className="col-span-1"></div>
 
         <div className="right-side text-white md:col-span-5 space-y-6">
           <div className="flex items-center gap-3">
             <h3 className="text-2xl md:text-4xl">ABOUT SHAKUL SHOTS</h3>{' '}
             <div className="bg-white/60 w-[60px] md:w-[100px] h-px"></div>
           </div>
-          <p className="tagline text-2xl font-extralight">
-            {block.paragraphOne}
-          </p>
-          <p className="about-content font-extralight">
-            {block.paragraphTwo}
-          </p>
+          <p className="tagline text-2xl font-extralight">{block.paragraphOne}</p>
+          <p className="about-content font-extralight">{block.paragraphTwo}</p>
         </div>
       </div>
     </section>

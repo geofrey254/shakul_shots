@@ -89,13 +89,16 @@ export default function Albums({ block }: AlbumsProps) {
         }
       `}</style>
 
-      <section className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-12 md:py-20 text-white border-t border-zinc-800">
+      <section
+        id="albums"
+        className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-12 md:py-20 text-white border-t border-zinc-800"
+      >
         {/* Header */}
         <div
           className="flex justify-center items-center gap-1 mb-6 text-sm tracking-wider text-gray-400"
           style={{ animation: 'slideIn 0.5s ease-out' }}
         >
-          <span>02</span>
+          <span>03</span>
           <span className="text-zinc-600">{'//'}</span>
           <span className="font-medium">PHOTO ALBUMS</span>
         </div>

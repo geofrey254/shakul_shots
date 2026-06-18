@@ -1,0 +1,22 @@
+# =========================================
+# Robots.txt for Shakul Shots
+# =========================================
+
+# All user agents
+User-agent: *
+# Public pages allowed
+Allow: /
+Allow: /#about
+Allow: /#services
+Allow: /#contact
+Allow: /#portfolio
+Allow: /#albums
+
+# Sensitive pages disallowed
+Disallow: /admin/
+Disallow: /api/
+Disallow: /__next/
+
+# Sitemap location
+Sitemap: https://www.shakulshots.com/sitemap.xml
+Host: https://www.shakulshots.com

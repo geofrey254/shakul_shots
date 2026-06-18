@@ -33,9 +33,10 @@ export default function Navbar() {
 
   const navItems = [
     { name: 'Home', href: '/', icon: CiHome },
-    { name: 'Gallery', href: '#portfolio' },
     { name: 'About Us', href: '#about' },
+    { name: 'Albums', href: '#albums' },
     { name: 'Services', href: '#services' },
+    { name: 'Gallery', href: '#portfolio' },
     { name: 'Contact', href: '#contact' },
   ]
 
@@ -186,7 +187,6 @@ export default function Navbar() {
                           href: 'https://instagram.com/shakul_shots',
                           name: 'Instagram',
                         },
-                        { icon: FaXTwitter, href: 'https://twitter.com/shakul_shots', name: 'X' },
                         {
                           icon: FaTiktok,
                           href: 'https://www.tiktok.com/@shakul_shots',
@@ -247,9 +247,9 @@ export default function Navbar() {
                 </button>
               </div>
               <div className="flex justify-center mb-8">
-                <Image src="/images/white.png" alt="Logo" width={80} height={80} />
+                <Image src="/images/white.png" alt="Logo" width={60} height={60} />
               </div>
-              <ul className="flex flex-col gap-8 mb-8">
+              <ul className="flex flex-col gap-8 mb-4">
                 {navItems.map((item, i) => (
                   <li key={i}>
                     <Link
@@ -284,7 +284,6 @@ export default function Navbar() {
                   href: 'https://www.instagram.com/shakul_shots',
                   name: 'Instagram',
                 },
-                { icon: FaXTwitter, href: 'https://twitter.com/shakul_shots', name: 'X' },
                 { icon: FaTiktok, href: 'https://www.tiktok.com/@shakul_shots', name: 'TikTok' },
                 { icon: FaYoutube, href: 'https://youtube.com/@shakul_shots', name: 'YouTube' },
               ].map((social, i) => (

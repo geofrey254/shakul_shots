@@ -29,7 +29,7 @@ export default function OurServices({ block }: OurServicesProps) {
         className="flex items-center gap-1 mb-6 text-sm tracking-wider text-gray-400"
         style={{ animation: 'slideIn 0.5s ease-out' }}
       >
-        <span>01</span>
+        <span>02</span>
         <span className="text-zinc-600">{'//'}</span>
         <span className="font-medium">SERVICES</span>
       </div>
@@ -52,7 +52,7 @@ export default function OurServices({ block }: OurServicesProps) {
             className="text-gray-400 text-base md:text-lg leading-relaxed"
             style={{ animation: 'fadeInUp 0.6s ease-out 0.2s both' }}
           >
-           {block.sectionParagraph}
+            {block.sectionParagraph}
           </p>
         </div>
       </div>
