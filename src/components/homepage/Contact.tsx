@@ -1,29 +1,29 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-"use client"
-import React, { useState, useEffect } from 'react';
-import Link from 'next/link';
-import { Mail, Phone, MapPin, Send, ArrowUpRight, Loader2 } from 'lucide-react';
+'use client'
+import React, { useState, useEffect } from 'react'
+import Link from 'next/link'
+import { Mail, Phone, MapPin, Send, ArrowUpRight, Loader2 } from 'lucide-react'
 import { FaFacebook, FaInstagram, FaTiktok } from 'react-icons/fa'
 
 interface ContactProps {
-  block:{
-    sectionTitle: string;
-    sectionParagraph: string;
-    email: string;
-    phoneNumber?: string;
-    location?: string;
-    instagramLink?: string;
-    facebookLink?: string;
-    tiktokLink?: string;
+  block: {
+    sectionTitle: string
+    sectionParagraph: string
+    email: string
+    phoneNumber?: string
+    location?: string
+    instagramLink?: string
+    facebookLink?: string
+    tiktokLink?: string
   }
 }
 
-export default function Contact({ block }:ContactProps) {
+export default function Contact({ block }: ContactProps) {
   const [formData, setFormData] = useState<any>({
     name: '',
     email: '',
     phone: '',
-    message: ''
+    message: '',
   })
   const [formLoading, setFormLoading] = useState(true)
   const [formError, setFormError] = useState<string | null>(null)
@@ -42,7 +42,7 @@ export default function Contact({ block }:ContactProps) {
           name: '',
           email: '',
           phone: '',
-          message: ''
+          message: '',
         })
         setFormError(null)
       } catch (error) {
@@ -52,7 +52,7 @@ export default function Contact({ block }:ContactProps) {
         setFormLoading(false)
       }
     }
-    
+
     loadForm()
   }, [])
 
@@ -86,20 +86,20 @@ export default function Contact({ block }:ContactProps) {
     const { name, value } = e.target
     setFormData({
       ...formData,
-      [name]: value
+      [name]: value,
     })
     // Clear error for this field when user starts typing
     if (errors[name]) {
       setErrors({
         ...errors,
-        [name]: ''
+        [name]: '',
       })
     }
   }
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault()
-    
+
     if (!validateForm()) return
 
     const payload = {
@@ -108,15 +108,15 @@ export default function Contact({ block }:ContactProps) {
         { field: 'name', value: formData.name },
         { field: 'email', value: formData.email },
         { field: 'phone', value: formData.phone },
-        { field: 'message', value: formData.message }
+        { field: 'message', value: formData.message },
       ],
     }
 
     setSubmitting(true)
     setErrors({})
-    
+
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_PAYLOAD_URL}/api/form-submissions`, {
+      const res = await fetch(`${process.env.PAYLOAD_URL}/api/form-submissions`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
@@ -129,7 +129,7 @@ export default function Contact({ block }:ContactProps) {
           name: '',
           email: '',
           phone: '',
-          message: ''
+          message: '',
         })
         // Reset success message after 5 seconds
         setTimeout(() => setSuccess(false), 5000)
@@ -202,7 +202,10 @@ export default function Contact({ block }:ContactProps) {
         }
       `}</style>
 
-      <section id='contact' className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-20 text-white border-t border-zinc-800">
+      <section
+        id="contact"
+        className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-20 text-white border-t border-zinc-800"
+      >
         <div className="max-w-6xl 2xl:max-w-full mx-auto">
           {/* Header */}
           <div
@@ -210,7 +213,7 @@ export default function Contact({ block }:ContactProps) {
             style={{ animation: 'slideIn 0.5s ease-out' }}
           >
             <span>06</span>
-            <span className="text-zinc-600">{"//"}</span>
+            <span className="text-zinc-600">{'//'}</span>
             <span className="font-medium">CONTACT US</span>
           </div>
 
@@ -229,17 +232,15 @@ export default function Contact({ block }:ContactProps) {
               className="text-gray-400 text-base md:text-lg max-w-2xl"
               style={{ animation: 'fadeInUp 0.6s ease-out 0.2s both' }}
             >
-              Have a project in mind? We{"'"}d love to hear about it. Get in touch and let{"'"}s make it happen.
+              Have a project in mind? We{"'"}d love to hear about it. Get in touch and let{"'"}s
+              make it happen.
             </p>
           </div>
 
           {/* Content Grid */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
             {/* Contact Info */}
-            <div
-              className="space-y-8"
-              style={{ animation: 'fadeInUp 0.6s ease-out 0.3s both' }}
-            >
+            <div className="space-y-8" style={{ animation: 'fadeInUp 0.6s ease-out 0.3s both' }}>
               {/* Info Cards */}
               <div className="space-y-4">
                 <Link
@@ -319,10 +320,7 @@ export default function Contact({ block }:ContactProps) {
             </div>
 
             {/* Contact Form */}
-            <div
-              className="space-y-6"
-              style={{ animation: 'fadeInUp 0.6s ease-out 0.4s both' }}
-            >
+            <div className="space-y-6" style={{ animation: 'fadeInUp 0.6s ease-out 0.4s both' }}>
               {formLoading ? (
                 // Form Loading State
                 <div className="flex flex-col items-center justify-center py-20">
@@ -364,9 +362,7 @@ export default function Contact({ block }:ContactProps) {
 
                   {/* Name */}
                   <div className="input-wrapper relative">
-                    <label className="block text-sm text-gray-400 mb-2">
-                      Your Name *
-                    </label>
+                    <label className="block text-sm text-gray-400 mb-2">Your Name *</label>
                     <input
                       type="text"
                       name="name"
@@ -377,16 +373,12 @@ export default function Contact({ block }:ContactProps) {
                       placeholder="John Doe"
                     />
                     <div className="input-focus-line"></div>
-                    {errors.name && (
-                      <p className="text-red-400 text-xs mt-1">{errors.name}</p>
-                    )}
+                    {errors.name && <p className="text-red-400 text-xs mt-1">{errors.name}</p>}
                   </div>
 
                   {/* Email */}
                   <div className="input-wrapper relative">
-                    <label className="block text-sm text-gray-400 mb-2">
-                      Email Address *
-                    </label>
+                    <label className="block text-sm text-gray-400 mb-2">Email Address *</label>
                     <input
                       type="email"
                       name="email"
@@ -397,16 +389,12 @@ export default function Contact({ block }:ContactProps) {
                       placeholder="john@example.com"
                     />
                     <div className="input-focus-line"></div>
-                    {errors.email && (
-                      <p className="text-red-400 text-xs mt-1">{errors.email}</p>
-                    )}
+                    {errors.email && <p className="text-red-400 text-xs mt-1">{errors.email}</p>}
                   </div>
 
                   {/* Phone */}
                   <div className="input-wrapper relative">
-                    <label className="block text-sm text-gray-400 mb-2">
-                      Phone Number
-                    </label>
+                    <label className="block text-sm text-gray-400 mb-2">Phone Number</label>
                     <input
                       type="tel"
                       name="phone"
@@ -421,9 +409,7 @@ export default function Contact({ block }:ContactProps) {
 
                   {/* Message */}
                   <div className="input-wrapper relative">
-                    <label className="block text-sm text-gray-400 mb-2">
-                      Your Message *
-                    </label>
+                    <label className="block text-sm text-gray-400 mb-2">Your Message *</label>
                     <textarea
                       name="message"
                       value={formData.message}
@@ -468,5 +454,5 @@ export default function Contact({ block }:ContactProps) {
         </div>
       </section>
     </>
-  );
+  )
 }
