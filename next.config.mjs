@@ -17,7 +17,10 @@ const nextConfig = {
     domains:[
       'localhost',
       'images.unsplash.com',
-      'shakul-shots.vercel.app'
+      'shakul-shots.vercel.app',
+      'www.shakulshots.com',
+      'shakulshots.com',
+
     ]
   }
 }
