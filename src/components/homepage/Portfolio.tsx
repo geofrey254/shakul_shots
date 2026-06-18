@@ -12,13 +12,12 @@ interface PortfolioProps {
     sectionParagraph: string
     projects: Array<{
       id: number
-        image: {
-          url: string
-          alt: string
-        }
-        category: string
-        title: string
-      
+      image: {
+        url: string
+        alt: string
+      }
+      category: string
+      title: string
     }>
   }
 }
@@ -33,7 +32,10 @@ export default function Portfolio({ block }: PortfolioProps) {
     500: 2,
   }
   return (
-    <section className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-20 text-white border-t border-zinc-800" id='porfolio'>
+    <section
+      className="bg-black px-6 md:px-12 lg:px-8 2xl:px-16 py-20 text-white border-t border-zinc-800"
+      id="portfolio"
+    >
       <div className="max-w-7xl 2xl:max-w-full mx-auto">
         {/* Header */}
         <div

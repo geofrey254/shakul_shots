@@ -6,8 +6,8 @@ import Link from 'next/link'
 import { Carousel, CarouselContent, CarouselItem } from '@/components/ui/carousel'
 import Autoplay from 'embla-carousel-autoplay'
 import { Camera } from 'lucide-react'
-import { FaInstagram } from "react-icons/fa";
-import { SlSocialLinkedin } from "react-icons/sl";
+import { FaInstagram } from 'react-icons/fa'
+import { SlSocialLinkedin } from 'react-icons/sl'
 import { FiFacebook } from 'react-icons/fi'
 import { RiTiktokLine } from 'react-icons/ri'
 
@@ -105,7 +105,7 @@ export default function Team({ block }: TeamProps) {
                       src={member.photo.url}
                       alt={member.photo.alt}
                       fill
-                      className="object-cover transition-transform duration-700 group-hover:scale-110"
+                      className="object-cover object-top transition-transform duration-700 group-hover:scale-110"
                     />
                     <div className="absolute inset-0 bg-linear-to-t from-black via-black/60 to-transparent z-10"></div>
 

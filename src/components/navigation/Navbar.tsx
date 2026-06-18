@@ -33,7 +33,7 @@ export default function Navbar() {
 
   const navItems = [
     { name: 'Home', href: '/', icon: CiHome },
-    { name: 'Gallery', href: '/' },
+    { name: 'Gallery', href: '#portfolio' },
     { name: 'About Us', href: '#about' },
     { name: 'Services', href: '#services' },
     { name: 'Contact', href: '#contact' },
@@ -185,7 +185,11 @@ export default function Navbar() {
                           name: 'Instagram',
                         },
                         { icon: FaXTwitter, href: 'https://twitter.com/shakul_shots', name: 'X' },
-                        { icon: FaTiktok, href: 'https://www.tiktok.com/@shakul_shots', name: 'TikTok' },
+                        {
+                          icon: FaTiktok,
+                          href: 'https://www.tiktok.com/@shakul_shots',
+                          name: 'TikTok',
+                        },
                         {
                           icon: FaYoutube,
                           href: 'https://youtube.com/@shakul_shots',
@@ -212,7 +216,9 @@ export default function Navbar() {
                 {/* Footer */}
                 <div className="relative mt-auto border-t border-white/10 bg-linear-to-t from-white/5 to-transparent p-6">
                   <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-white/30 to-transparent"></div>
-                  <p className="text-center text-white/40 text-xs">© 2025 Shakul Shots</p>
+                  <p className="text-center text-white/40 text-xs">
+                    © {new Date().getFullYear()} Shakul Shots
+                  </p>
                 </div>
               </div>
             </div>

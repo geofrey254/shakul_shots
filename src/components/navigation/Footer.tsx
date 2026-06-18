@@ -18,7 +18,9 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="flex flex-col md:flex-row justify-center items-center pt-8 border-t border-zinc-800 gap-4">
-          <p className="text-gray-500 text-xs">© 2025 Shakul. All rights reserved.</p> 
+          <p className="text-gray-500 text-xs">
+            © {new Date().getFullYear()} Shakul. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
