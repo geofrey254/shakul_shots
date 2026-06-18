@@ -78,7 +78,7 @@ export default function Hero({ block }: HeroProps) {
                       {slide.image.category}
                     </span>
 
-                    <h1 className="text-white text-5xl md:text-6xl font-bold leading-tight">
+                    <h1 className="text-white text-4xl md:text-6xl font-bold leading-tight">
                       {slide.title}
                     </h1>
 
@@ -118,7 +118,7 @@ export default function Hero({ block }: HeroProps) {
           ))}
         </CarouselContent>
         {/* Navigation Buttons */}
-        <div className="absolute right-8 bottom-[39vh] md:top-1/2 -translate-y-1/2 z-30 flex md:flex-col gap-8 items-center">
+        <div className="absolute right-8 bottom-[50vh] md:top-1/2 -translate-y-1/2 z-30 flex md:flex-col gap-8 items-center">
           <CarouselPrevious className="static! translate-x-0! bg-transparent hover:bg-transparent text-white/50 hover:text-white transition-colors">
             <FaChevronLeft />
           </CarouselPrevious>

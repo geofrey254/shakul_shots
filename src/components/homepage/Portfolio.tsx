@@ -90,7 +90,7 @@ export default function Portfolio({ block }: PortfolioProps) {
 
               {/* Info Overlay */}
               <div className="absolute bottom-0 left-0 right-0 p-4  transition-all duration-500">
-                <h3 className="text-lg font-semibold">{project.title}</h3>
+                <h3 className="text-sm md:text-lg font-semibold">{project.title}</h3>
               </div>
             </div>
           ))}
